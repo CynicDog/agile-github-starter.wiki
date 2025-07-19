@@ -1,13 +1,3 @@
-📚 Table of Contents
-
-1. [Create an Issue](https://github.com/CynicDog/agile-github-starter/wiki/_new#create-an-issue)
-2. [Commit Code to the Branch](https://github.com/CynicDog/agile-github-starter/wiki/_new#commit-code-to-the-branch)
-3. [Open a Pull Request](https://github.com/CynicDog/agile-github-starter/wiki/_new#open-a-pull-request)
-4. [CI/CD Bot Comment](https://github.com/CynicDog/agile-github-starter/wiki/_new#cicd-bot-comment)
-5. [Merge Sequence](https://github.com/CynicDog/agile-github-starter/wiki/_new#merge-sequence)
-6. [Production Deployment](https://github.com/CynicDog/agile-github-starter/wiki/_new#production-deployment)
-7. [Cleanup](https://github.com/CynicDog/agile-github-starter/wiki/_new#cleanup)
-
 ### How It Works — Step-by-Step
 
 1. ### Create an Issue
