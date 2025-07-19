@@ -1,5 +1,3 @@
-### How It Works — Step-by-Step
-
 1. ### Create an Issue
 
    * Start by creating a new GitHub issue
@@ -10,8 +8,6 @@
      * `feature/issue-<number>` — for regular work
      * `hotfix/issue-<number>` — if the issue is labeled `hotfix`
      <img alt="image" src="https://github.com/user-attachments/assets/9c0ee94d-7db2-4b38-b9e9-e1918d8d9e4f" />
-
-
 
 
 2. ### Commit Code to the Branch
